@@ -1,0 +1,73 @@
+body{
+background:black;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+
+/* element selector */
+p{
+color:#555;
+line-height:1.6;
+}
+
+/* intro class */
+.intro{
+font-style:italic;
+color:#1DB954;
+}
+
+/* highlight class */
+.highlight{
+background:#1DB954;
+color:black;
+padding:8px;
+width:50%;
+margin:auto;
+}
+
+/* id selector */
+#header{
+color:#1DB954;
+font-size:32px;
+margin-bottom:20px;
+}
+
+/* box class */
+.box{
+border:1px solid #ccc;
+padding:16px;
+width:40%;
+margin:auto;
+}
+
+/* form input */
+input{
+padding:8px;
+margin:5px;
+}
+
+/* table style */
+table{
+margin:auto;
+margin-top:20px;
+border-collapse:collapse;
+width:70%;
+background:#111;
+}
+
+th{
+background:#1DB954;
+color:black;
+padding:10px;
+}
+
+td{
+padding:10px;
+border:1px solid #333;
+}
+
+a{
+color:#1DB954;
+text-decoration:none;
+}
